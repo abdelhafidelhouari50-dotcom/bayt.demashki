@@ -1,0 +1,1051 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="البيت الدمشقي - أفضل مطعم شاورما ومشاوي في الرباط. تجربة طعام سورية أصيلة مع خدمة التوصيل. احجز طاولتك الآن.">
+<meta name="keywords" content="البيت الدمشقي, مطعم سوري, شاورما, مشاوي, رباط, elbayt eldimashki, restaurant syrien rabat, shawarma rabat">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="البيت الدمشقي | Elbayt Eldimashki">
+<meta property="og:description" content="أفضل مطعم شاورما ومشاوي في الرباط - تجربة طعام سورية أصيلة">
+<meta property="og:type" content="restaurant">
+<title>البيت الدمشقي | Elbayt Eldimashki — شاورما ومشاوي، الرباط</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#C9A843;--gold-l:#E8C97A;--gold-d:#9A7D2A;
+  --dark:#0A0600;--dark2:#130D00;--dark3:#1C1500;--dark4:#261C00;
+  --cream:#FFF8E7;--txt:rgba(255,255,255,.85);--border:rgba(201,168,67,.25);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--dark);color:#fff;overflow-x:hidden;direction:rtl}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--dark)}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:22px 6%;display:flex;align-items:center;justify-content:space-between;transition:all .4s}
+nav.sc{background:rgba(10,6,0,.96);backdrop-filter:blur(12px);padding:13px 6%;border-bottom:1px solid var(--border)}
+.nav-logo{font-size:1.35rem;font-weight:800;color:var(--gold);text-decoration:none}
+.nav-logo span{color:#fff}
+.nav-links{display:flex;gap:32px;list-style:none;align-items:center}
+.nav-links a{color:var(--txt);text-decoration:none;font-size:.93rem;font-weight:500;transition:color .3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;right:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+.nav-links a:hover{color:var(--gold)}.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{background:var(--gold)!important;color:var(--dark)!important;padding:10px 26px!important;border-radius:30px!important;font-weight:700!important}
+.nav-cta::after{display:none!important}
+.nav-cta:hover{background:var(--gold-l)!important;box-shadow:0 8px 25px rgba(201,168,67,.4)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.ham span{display:block;width:25px;height:2px;background:var(--gold);border-radius:2px;transition:all .3s}
+
+/* MOBILE MENU */
+.mob-menu{display:none;position:fixed;inset:0;background:rgba(10,6,0,.97);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.mob-menu.open{display:flex}
+.mob-menu a{color:#fff;text-decoration:none;font-size:1.5rem;font-weight:600;transition:color .3s}
+.mob-menu a:hover{color:var(--gold)}
+.mob-close{position:absolute;top:25px;left:25px;background:none;border:none;color:var(--gold);font-size:1.8rem;cursor:pointer}
+
+/* HERO */
+#hero{position:relative;height:100vh;min-height:620px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:0}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,6,0,.55) 0%,rgba(10,6,0,.2) 45%,rgba(10,6,0,.7) 100%);z-index:1}
+.hero-c{position:relative;z-index:2;text-align:center;padding:0 20px;animation:fiu .9s ease both}
+.hero-badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:6px 22px;border-radius:30px;font-size:.82rem;letter-spacing:3px;margin-bottom:28px}
+.hero-title{font-size:clamp(3rem,9vw,6.5rem);font-weight:800;line-height:1.05;margin-bottom:18px}
+.hero-title .g{color:var(--gold)}
+.hero-sub{font-size:clamp(.95rem,2.5vw,1.3rem);color:var(--txt);margin-bottom:42px;font-weight:300;letter-spacing:1px}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-p{background:var(--gold);color:var(--dark);padding:15px 38px;border-radius:50px;text-decoration:none;font-weight:700;font-size:1rem;transition:all .3s;display:inline-flex;align-items:center;gap:10px}
+.btn-p:hover{background:var(--gold-l);transform:translateY(-3px);box-shadow:0 15px 40px rgba(201,168,67,.45)}
+.btn-s{background:transparent;color:#fff;padding:15px 38px;border-radius:50px;text-decoration:none;font-weight:600;font-size:1rem;border:2px solid rgba(255,255,255,.45);transition:all .3s;display:inline-flex;align-items:center;gap:10px}
+.btn-s:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+.hero-scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--gold);font-size:.72rem;letter-spacing:2px;animation:bounce 2s infinite}
+
+/* STATS */
+.stats{background:var(--dark3);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 6%;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:10px}
+.stat-n{font-size:2.1rem;font-weight:800;color:var(--gold);display:block}
+.stat-l{font-size:.82rem;color:var(--txt);margin-top:4px}
+
+/* SECTIONS */
+section{padding:88px 6%}
+.sh{text-align:center;margin-bottom:58px}
+.stag{display:inline-block;color:var(--gold);font-size:.82rem;letter-spacing:4px;text-transform:uppercase;margin-bottom:14px}
+.stitle{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:700;margin-bottom:14px}
+.stitle .g{color:var(--gold)}
+.sline{width:55px;height:2px;background:var(--gold);margin:0 auto}
+.sdesc{color:var(--txt);max-width:580px;margin:18px auto 0;line-height:1.85;font-size:1.02rem}
+
+/* ABOUT */
+#about{background:var(--dark2);overflow:hidden;position:relative}
+#about::before{content:'البيت الدمشقي';position:absolute;font-size:14rem;font-weight:800;color:rgba(201,168,67,.03);white-space:nowrap;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.about-g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1100px;margin:0 auto}
+.about-t h3{font-size:1.75rem;color:var(--gold);margin-bottom:18px;font-weight:700}
+.about-t p{color:var(--txt);line-height:1.9;font-size:1.03rem;margin-bottom:18px}
+.about-feats{display:flex;flex-direction:column;gap:14px;margin-top:28px}
+.about-feat{display:flex;align-items:center;gap:14px;color:var(--txt);font-size:.97rem}
+.about-feat i{color:var(--gold);width:20px}
+.about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.aimg{border-radius:14px;overflow:hidden;aspect-ratio:1;border:1px solid var(--border)}
+.aimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.aimg:hover img{transform:scale(1.06)}
+.aimg:first-child{grid-column:1/-1;aspect-ratio:16/9}
+
+/* MENU */
+#menu{background:var(--dark)}
+.menu-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:48px;flex-wrap:wrap}
+.mtab{padding:9px 26px;border:1px solid var(--border);border-radius:30px;background:transparent;color:var(--txt);cursor:pointer;transition:all .3s;font-family:'Tajawal',sans-serif;font-size:.93rem}
+.mtab.active,.mtab:hover{background:var(--gold);color:var(--dark);border-color:var(--gold);font-weight:700}
+.menu-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(295px,1fr));gap:24px;max-width:1200px;margin:0 auto}
+.mc{background:var(--dark2);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .3s}
+.mc:hover{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 20px 50px rgba(201,168,67,.13)}
+.mc-img{height:190px;background:var(--dark3);display:flex;align-items:center;justify-content:center;font-size:4rem;border-bottom:1px solid var(--border);overflow:hidden}
+.mc-img img{width:100%;height:100%;object-fit:contain;padding:10px;transition:transform .4s}
+.mc:hover .mc-img img{transform:scale(1.07)}
+.mc-body{padding:20px}
+.mc-title{font-size:1.15rem;font-weight:700;margin-bottom:8px}
+.mc-desc{color:var(--txt);font-size:.88rem;line-height:1.65;margin-bottom:16px}
+.mc-foot{display:flex;align-items:center;justify-content:space-between}
+.mc-price{color:var(--gold);font-size:1.1rem;font-weight:700}
+.mc-btn{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:7px 16px;border-radius:20px;font-family:'Tajawal',sans-serif;cursor:pointer;transition:all .3s;font-size:.83rem;text-decoration:none;display:inline-block}
+.mc-btn:hover{background:var(--gold);color:var(--dark)}
+
+/* RESERVATION */
+#reservation{background:var(--dark2)}
+.res-wrap{max-width:740px;margin:0 auto;background:var(--dark3);border:1px solid var(--border);border-radius:22px;padding:48px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.fi{display:flex;flex-direction:column;gap:7px}
+.fi.full{grid-column:1/-1}
+.fi label{font-size:.88rem;color:var(--gold);font-weight:500}
+.fi input,.fi select,.fi textarea{background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:10px;padding:13px 16px;color:#fff;font-family:'Tajawal',sans-serif;font-size:.93rem;transition:border-color .3s;outline:none;width:100%}
+.fi input:focus,.fi select:focus,.fi textarea:focus{border-color:var(--gold);background:rgba(201,168,67,.05)}
+.fi select option{background:var(--dark3)}
+.fi textarea{resize:vertical;min-height:95px}
+.res-btn{width:100%;padding:17px;background:var(--gold);color:var(--dark);border:none;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:1.08rem;font-weight:700;cursor:pointer;transition:all .3s;margin-top:8px}
+.res-btn:hover{background:var(--gold-l);transform:translateY(-2px);box-shadow:0 10px 30px rgba(201,168,67,.4)}
+.res-ok{display:none;text-align:center;padding:35px 15px;animation:fiu .5s ease}
+.res-ok.show{display:block}
+.ok-icon{font-size:3.8rem;color:var(--gold);margin-bottom:22px;display:block}
+.ok-title{font-size:1.75rem;font-weight:700;color:var(--gold);margin-bottom:20px}
+.ok-msg{color:var(--txt);line-height:2.1;font-size:1.05rem;border:1px solid var(--border);border-radius:16px;padding:28px;background:rgba(201,168,67,.04)}
+.ok-msg strong{color:var(--gold)}
+
+/* LOCATIONS */
+#locations{background:var(--dark)}
+.locs-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:28px;max-width:1100px;margin:0 auto}
+.lc{background:var(--dark2);border:1px solid var(--border);border-radius:20px;overflow:hidden;transition:all .3s}
+.lc:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(201,168,67,.13);border-color:var(--gold)}
+.lc-map{height:195px;background:var(--dark3);overflow:hidden}
+.lc-map iframe{width:100%;height:100%;border:none;filter:grayscale(1) invert(1);opacity:.7}
+.lc-body{padding:24px}
+.lc-badge{display:inline-block;background:rgba(201,168,67,.14);color:var(--gold);padding:4px 13px;border-radius:20px;font-size:.78rem;font-weight:700;margin-bottom:13px}
+.lc-name{font-size:1.25rem;font-weight:700;margin-bottom:12px}
+.lc-info{display:flex;flex-direction:column;gap:9px}
+.lci{display:flex;align-items:center;gap:11px;color:var(--txt);font-size:.92rem;text-decoration:none;transition:color .3s}
+.lci:hover{color:var(--gold)}
+.lci i{color:var(--gold);width:16px;font-size:.88rem}
+.lc-call{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;padding:11px;background:rgba(201,168,67,.08);border:1px solid var(--border);border-radius:10px;color:var(--gold);text-decoration:none;font-weight:600;transition:all .3s}
+.lc-call:hover{background:var(--gold);color:var(--dark)}
+
+/* REVIEWS */
+#reviews{background:var(--dark2);overflow:hidden}
+.rv-sl{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;padding:8px 0 28px;scroll-snap-type:x mandatory}
+.rv-sl::-webkit-scrollbar{display:none}
+.rv{flex:0 0 340px;background:var(--dark3);border:1px solid var(--border);border-radius:20px;padding:28px;scroll-snap-align:start;transition:all .3s}
+.rv:hover{border-color:var(--gold);transform:translateY(-3px)}
+.rv-stars{color:var(--gold);margin-bottom:13px;letter-spacing:2px}
+.rv-txt{color:var(--txt);line-height:1.82;font-size:.92rem;margin-bottom:18px;font-style:italic}
+.rv-auth{display:flex;align-items:center;gap:11px}
+.rv-av{width:42px;height:42px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--dark);font-size:1.05rem;flex-shrink:0}
+.rv-name{font-weight:700;font-size:.92rem}
+.rv-date{color:rgba(255,255,255,.38);font-size:.78rem;margin-top:2px}
+.rv-g{margin-right:auto;color:var(--gold)}
+.rv-nav{display:flex;justify-content:center;gap:10px;margin-top:28px}
+.rv-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--gold);cursor:pointer;font-size:.95rem;transition:all .3s}
+.rv-nav button:hover{background:var(--gold);color:var(--dark)}
+
+/* DELIVERY */
+.del-ban{background:linear-gradient(135deg,var(--dark3),var(--dark4));border:1px solid var(--border);border-radius:22px;padding:48px;text-align:center;max-width:880px;margin:0 auto}
+.del-ban h2{font-size:2.4rem;font-weight:800;margin-bottom:13px}
+.del-ban p{color:var(--txt);font-size:1.05rem;margin-bottom:32px}
+.del-apps{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.dal{display:flex;align-items:center;gap:10px;padding:13px 28px;border:1px solid var(--border);border-radius:12px;color:#fff;text-decoration:none;font-weight:600;transition:all .3s;background:rgba(255,255,255,.04)}
+.dal:hover{border-color:var(--gold);color:var(--gold);background:rgba(201,168,67,.09);transform:translateY(-3px)}
+
+/* SOCIAL */
+#social{background:var(--dark)}
+.ig-g{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;max-width:980px;margin:0 auto 38px}
+.ig-i{aspect-ratio:1;background:var(--dark3);border-radius:10px;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:2rem;position:relative;cursor:pointer;overflow:hidden;transition:all .3s}
+.ig-i:hover{transform:scale(1.05);border-color:var(--gold)}
+.ig-ov{position:absolute;inset:0;background:rgba(201,168,67,.2);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.ig-i:hover .ig-ov{opacity:1}
+.soc-links{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+.sl{display:flex;align-items:center;gap:11px;padding:13px 28px;border:1px solid var(--border);border-radius:12px;color:#fff;text-decoration:none;font-weight:600;transition:all .3s;background:rgba(255,255,255,.03)}
+.sl:hover{border-color:var(--gold);background:rgba(201,168,67,.09);transform:translateY(-3px)}
+.sl i{font-size:1.25rem}
+.sl.ig i{color:#E1306C}
+.sl.wa i{color:#25D366}
+
+/* FOOTER */
+footer{background:var(--dark2);border-top:1px solid var(--border);padding:58px 6% 28px}
+.footer-g{display:grid;grid-template-columns:2fr 1fr 1fr;gap:46px;margin-bottom:38px}
+.fbrand{font-size:1.75rem;font-weight:800;color:var(--gold);margin-bottom:13px}
+.fdesc{color:var(--txt);line-height:1.85;font-size:.93rem;margin-bottom:22px}
+.fsocs{display:flex;gap:11px}
+.fsoc{width:38px;height:38px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--txt);text-decoration:none;transition:all .3s;font-size:.88rem}
+.fsoc:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+.fct{font-size:1.05rem;font-weight:700;color:var(--gold);margin-bottom:18px}
+.fl{list-style:none;display:flex;flex-direction:column;gap:11px}
+.fl a{color:var(--txt);text-decoration:none;transition:color .3s;font-size:.92rem;display:flex;align-items:center;gap:8px}
+.fl a:hover{color:var(--gold)}
+.fbot{border-top:1px solid var(--border);padding-top:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.fbot p{color:rgba(255,255,255,.38);font-size:.83rem}
+
+/* FLOAT BTNS */
+.float-btns{position:fixed;bottom:28px;left:28px;z-index:999;display:flex;flex-direction:column;gap:11px}
+.fb{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.35rem;text-decoration:none;transition:all .3s;box-shadow:0 5px 20px rgba(0,0,0,.3);position:relative}
+.fb:hover{transform:scale(1.12)}
+.fbt{position:absolute;right:calc(100% + 11px);background:rgba(0,0,0,.82);color:#fff;padding:5px 13px;border-radius:8px;font-size:.78rem;white-space:nowrap;font-family:'Tajawal',sans-serif;opacity:0;pointer-events:none;transition:opacity .3s}
+.fb:hover .fbt{opacity:1}
+.fb-wa{background:#25D366;color:#fff;animation:pulse 2s infinite}
+.fb-call{background:var(--gold);color:var(--dark)}
+.fb-res{background:var(--dark4);color:var(--gold);border:1px solid var(--gold)}
+.btt{position:fixed;bottom:28px;right:28px;width:43px;height:43px;border-radius:50%;background:var(--gold);color:var(--dark);border:none;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;z-index:999;transition:all .3s;opacity:0;pointer-events:none;box-shadow:0 5px 20px rgba(201,168,67,.4)}
+.btt.show{opacity:1;pointer-events:all}
+.btt:hover{transform:translateY(-3px)}
+
+/* LOADER */
+#loader{position:fixed;inset:0;background:var(--dark);z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity .5s}
+#loader.h{opacity:0;pointer-events:none}
+.ring{width:58px;height:58px;border:3px solid var(--border);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite}
+
+/* REVEAL */
+.rev{opacity:0;transform:translateY(38px);transition:opacity .7s,transform .7s}
+.rev.vis{opacity:1;transform:none}
+
+/* ANIMATIONS */
+@keyframes fiu{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-9px)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 0 0 10px rgba(37,211,102,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* LANG SWITCHER */
+.lang-wrap{position:relative}
+.lang-btn{display:flex;align-items:center;gap:7px;background:rgba(201,168,67,.1);border:1px solid var(--border);color:var(--gold);padding:7px 15px;border-radius:30px;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:.85rem;transition:all .3s;white-space:nowrap}
+.lang-btn:hover{background:rgba(201,168,67,.2)}
+.lang-drop{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(-6px);background:rgba(15,10,0,.97);border:1px solid var(--border);border-radius:14px;overflow:hidden;min-width:155px;opacity:0;pointer-events:none;transition:all .22s;z-index:2000;backdrop-filter:blur(14px);box-shadow:0 15px 40px rgba(0,0,0,.5)}
+.lang-drop.open{opacity:1;pointer-events:all;transform:translateX(-50%) translateY(0)}
+.lang-item{display:flex;align-items:center;gap:10px;padding:10px 18px;cursor:pointer;transition:background .2s;font-family:'Tajawal',sans-serif;font-size:.88rem;color:var(--txt);border:none;background:transparent;width:100%;text-align:right}
+.lang-item:hover{background:rgba(201,168,67,.1);color:var(--gold)}
+.lang-item.act{color:var(--gold);font-weight:700;background:rgba(201,168,67,.06)}
+.lang-item .lf{font-size:1.08rem;flex-shrink:0}
+.lang-sep{height:1px;background:var(--border);margin:2px 0}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .nav-links{display:none}.ham{display:flex}
+  .about-g{grid-template-columns:1fr}.about-imgs{display:none}
+  .footer-g{grid-template-columns:1fr;gap:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .ig-g{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:600px){
+  section{padding:68px 5%}
+  .res-wrap{padding:28px 18px}
+  .fg{grid-template-columns:1fr}
+  .locs-g{grid-template-columns:1fr}
+  .del-ban{padding:28px 18px}.del-ban h2{font-size:1.75rem}
+  .float-btns{bottom:18px;left:14px}.btt{bottom:18px;right:14px}
+}
+</style>
+</head>
+<body>
+
+<div id="loader"><div class="ring"></div></div>
+
+<div class="mob-menu" id="mob">
+  <button class="mob-close" onclick="closeMob()"><i class="fas fa-times"></i></button>
+  <a href="#hero" onclick="closeMob()">الرئيسية</a>
+  <a href="#about" onclick="closeMob()">من نحن</a>
+  <a href="#menu" onclick="closeMob()">قائمة الطعام</a>
+  <a href="#reservation" onclick="closeMob()">حجز طاولة</a>
+  <a href="#locations" onclick="closeMob()">فروعنا</a>
+  <a href="#reviews" onclick="closeMob()">آراء العملاء</a>
+</div>
+
+<nav id="nav">
+  <a href="#hero" class="nav-logo">البيت <span>الدمشقي</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">من نحن</a></li>
+    <li><a href="#menu">قائمة الطعام</a></li>
+    <li><a href="#locations">فروعنا</a></li>
+    <li><a href="#reviews">آراء العملاء</a></li>
+    <li><a href="#reservation" class="nav-cta">احجز طاولة</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="lang-wrap" id="langWrap">
+      <button class="lang-btn" onclick="toggleLang(event)" id="langBtn">
+        <span id="aFlag">🇸🇦</span>
+        <span id="aLang">العربية</span>
+        <i class="fas fa-chevron-down" style="font-size:.65rem;opacity:.7;transition:transform .25s" id="langChev"></i>
+      </button>
+      <div class="lang-drop" id="langDrop">
+        <button class="lang-item act" onclick="setLang('ar')"><span class="lf">🇸🇦</span> العربية</button>
+        <div class="lang-sep"></div>
+        <button class="lang-item" onclick="setLang('en')"><span class="lf">🇬🇧</span> English</button>
+        <button class="lang-item" onclick="setLang('es')"><span class="lf">🇪🇸</span> Español</button>
+        <button class="lang-item" onclick="setLang('fr')"><span class="lf">🇫🇷</span> Français</button>
+        <button class="lang-item" onclick="setLang('de')"><span class="lf">🇩🇪</span> Deutsch</button>
+      </div>
+    </div>
+    <div class="ham" onclick="openMob()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <video class="hero-vid" autoplay muted loop playsinline preload="auto">
+    <source src="videos/hero-video.mp4" type="video/mp4">
+  </video>
+  <div class="hero-ov"></div>
+  <div class="hero-c">
+    <h1 class="hero-title">البيت<br><span class="g">الدمشقي</span></h1>
+    <p class="hero-sub">شاورما &nbsp;•&nbsp; مشاوي &nbsp;•&nbsp; أطباق سورية أصيلة</p>
+    <div class="hero-btns">
+      <a href="#reservation" class="btn-p"><i class="fas fa-calendar-check"></i> احجز طاولتك</a>
+      <a href="#menu" class="btn-s"><i class="fas fa-utensils"></i> اكتشف القائمة</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span style="font-size:.68rem;letter-spacing:2px">اكتشف</span><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="rev"><span class="stat-n">+10</span><div class="stat-l">سنوات من الخبرة</div></div>
+  <div class="rev"><span class="stat-n">3</span><div class="stat-l">فروع في الرباط</div></div>
+  <div class="rev"><span class="stat-n">33K+</span><div class="stat-l">متابع على إنستغرام</div></div>
+  <div class="rev"><span class="stat-n">100%</span><div class="stat-l">مكونات طازجة</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="sh rev">
+    <div class="stag">✦ قصتنا</div>
+    <h2 class="stitle">تجربة طعام <span class="g">دمشقية أصيلة</span></h2>
+    <div class="sline"></div>
+  </div>
+  <div class="about-g">
+    <div class="about-t rev">
+      <h3>من دمشق إلى الرباط</h3>
+      <p>في البيت الدمشقي، نحمل إليكم أصالة المطبخ السوري بكل تفاصيله ونكهاته الفريدة. من شاورما الدجاج والغنم المتبل بالتوابل العطرية، إلى المشاوي الشهية المعدة على الفحم الطبيعي.</p>
+      <p>كل وجبة هي قصة تروي حكاية المطبخ الشامي العريق، مُعدّة بأيدي متمرسة وقلوب محبة، لنمنحكم تجربة طعام لا تُنسى.</p>
+      <div class="about-feats">
+        <div class="about-feat"><i class="fas fa-fire"></i><span>مشاوي طازجة يومياً على الفحم الطبيعي</span></div>
+        <div class="about-feat"><i class="fas fa-leaf"></i><span>مكونات طازجة 100% من مصادر محلية</span></div>
+        <div class="about-feat"><i class="fas fa-motorcycle"></i><span>خدمة توصيل سريعة لجميع أحياء الرباط</span></div>
+        <div class="about-feat"><i class="fas fa-star"></i><span>أكثر من 33,000 عميل راضٍ على إنستغرام</span></div>
+      </div>
+    </div>
+    <div class="about-imgs rev">
+      <div class="aimg"><img src="images/repas TWO.png" alt="البيت الدمشقي - تجربة الطعام" loading="lazy"></div>
+      <div class="aimg"><img src="images/repas one.png" alt="مشاوي البيت الدمشقي" loading="lazy"></div>
+      <div class="aimg"><img src="images/REPAS TREE.png" alt="أطباق البيت الدمشقي" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="sh rev">
+    <div class="stag">✦ قائمتنا</div>
+    <h2 class="stitle">أشهى <span class="g">المأكولات الدمشقية</span></h2>
+    <div class="sline"></div>
+    <p class="sdesc">اكتشف مجموعتنا المتنوعة من الأطباق السورية الأصيلة المعدة بأجود المكونات الطازجة</p>
+  </div>
+  <div class="menu-tabs">
+    <button class="mtab active" data-c="all">الكل</button>
+    <button class="mtab" data-c="salades">سلطات</button>
+    <button class="mtab" data-c="mezzes">مزيز</button>
+  </div>
+  <div class="menu-g">
+    <!-- SALADES -->
+    <div class="mc rev" data-c="salades">
+      <div class="mc-img"><img src="images/Les Salades/fattouch.png" alt="فتوش" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">فتوش</h3>
+        <p class="mc-desc">سلطة شامية بالخضار الطازجة، خبز محمص مقرمش، سماق ونعناع — نكهة منعشة لا مثيل لها</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+    <div class="mc rev" data-c="salades">
+      <div class="mc-img"><img src="images/Les Salades/taboule.png" alt="تبولة" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">تبولة</h3>
+        <p class="mc-desc">بقدونس طازج مفروم ناعم مع طماطم، برغل، عصير الليمون وزيت الزيتون البكر</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+    <div class="mc rev" data-c="salades">
+      <div class="mc-img"><img src="images/Les Salades/Salade coleslaw aux raisins secs et au maïs.png" alt="سلطة كولسلو" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">سلطة كولسلو بالزبيب والذرة</h3>
+        <p class="mc-desc">ملفوف طازج مع جزر، ذرة حلوة، زبيب وصلصة كريمية خفيفة — طازجة ولذيذة</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+    <div class="mc rev" data-c="salades">
+      <div class="mc-img"><img src="images/Les Salades/soupe de lentille.png" alt="شوربة العدس" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">شوربة العدس</h3>
+        <p class="mc-desc">شوربة العدس الكريمية الدافئة بالكمون والليمون، تُقدم مع خبز مقرمش وشرائح الليمون</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+
+    <!-- MEZZES -->
+    <div class="mc rev" data-c="mezzes">
+      <div class="mc-img"><img src="images/Mezzés/assiette de falafels.png" alt="فلافل" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">فلافل</h3>
+        <p class="mc-desc">كرات الحمص المتبلة بالأعشاب والتوابل، مقلية حتى التقرمش الذهبي — تُقدم مع صلصة الطحينة</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+    <div class="mc rev" data-c="mezzes">
+      <div class="mc-img"><img src="images/Mezzés/assiette de kabbeh.png" alt="كبة" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">كبة مقلية</h3>
+        <p class="mc-desc">كرات البرغل المحشوة باللحم المفروم الممزوج بالبصل والصنوبر والبهارات الشامية</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+    <div class="mc rev" data-c="mezzes">
+      <div class="mc-img"><img src="images/Mezzés/baba ghanouj.png" alt="بابا غنوج" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">بابا غنوج</h3>
+        <p class="mc-desc">باذنجان مشوي على الفحم مهروس مع الطحينة والثوم والليمون — نكهة مدخنة أصيلة لا تُقاوم</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+    <div class="mc rev" data-c="mezzes">
+      <div class="mc-img"><img src="images/Mezzés/boreks au poulet.png" alt="بوراك بالدجاج" loading="lazy"></div>
+      <div class="mc-body">
+        <h3 class="mc-title">بوراك بالدجاج</h3>
+        <p class="mc-desc">مثلثات عجين مقرمشة محشوة بالدجاج المتبل مع الجبن والأعشاب الطازجة — مقبلات لا تُقاوم</p>
+        <div class="mc-foot"><span class="mc-price">اطلب الآن</span><a href="https://wa.me/212658587371" target="_blank" class="mc-btn">واتساب</a></div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:38px" class="rev">
+    <a href="https://wa.me/212658587371?text=مرحبا، أريد الاطلاع على القائمة الكاملة" target="_blank" class="btn-p">
+      <i class="fab fa-whatsapp"></i> القائمة الكاملة عبر واتساب
+    </a>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+  <div class="sh rev">
+    <div class="stag">✦ احجز طاولتك</div>
+    <h2 class="stitle">استمتع بتجربة <span class="g">لا تُنسى</span></h2>
+    <div class="sline"></div>
+    <p class="sdesc">احجز طاولتك الآن وسنضمن لك تجربة طعام استثنائية في أجواء دمشقية أصيلة</p>
+  </div>
+  <div class="res-wrap rev">
+    <form id="resForm" onsubmit="doRes(event)">
+      <div class="fg">
+        <div class="fi">
+          <label><i class="fas fa-user"></i> الاسم الكامل *</label>
+          <input type="text" name="name" placeholder="أدخل اسمك الكامل" required>
+        </div>
+        <div class="fi">
+          <label><i class="fas fa-phone"></i> رقم الهاتف *</label>
+          <input type="tel" name="phone" placeholder="06XXXXXXXX" required>
+        </div>
+        <div class="fi">
+          <label><i class="fas fa-calendar"></i> تاريخ الحجز *</label>
+          <input type="date" name="date" id="dInput" required>
+        </div>
+        <div class="fi">
+          <label><i class="fas fa-clock"></i> وقت الحجز *</label>
+          <input type="time" name="time" required>
+        </div>
+        <div class="fi">
+          <label><i class="fas fa-users"></i> عدد الأشخاص *</label>
+          <select name="guests" required>
+            <option value="" disabled selected>اختر عدد الأشخاص</option>
+            <option>1 شخص</option><option>2 أشخاص</option><option>3 أشخاص</option>
+            <option>4 أشخاص</option><option>5 أشخاص</option><option>6 أشخاص</option>
+            <option>أكثر من 6</option>
+          </select>
+        </div>
+        <div class="fi">
+          <label><i class="fas fa-map-marker-alt"></i> اختر الفرع *</label>
+          <select name="branch" required>
+            <option value="" disabled selected>اختر الفرع</option>
+            <option>حي الرياض — النخيل</option>
+            <option>حسان — ش. علال بن عبدالله</option>
+            <option>كاروسيل مول</option>
+          </select>
+        </div>
+        <div class="fi full">
+          <label><i class="fas fa-comment"></i> ملاحظات خاصة (اختياري)</label>
+          <textarea name="notes" placeholder="أي طلبات خاصة، مناسبات، أو تفضيلات..."></textarea>
+        </div>
+      </div>
+      <button type="submit" class="res-btn"><i class="fas fa-calendar-check"></i> تأكيد الحجز</button>
+    </form>
+
+    <div class="res-ok" id="resOk">
+      <i class="fas fa-check-circle ok-icon"></i>
+      <h3 class="ok-title">تم استلام طلب حجزكم بنجاح!</h3>
+      <div class="ok-msg">
+        <p>بسم الله الرحمن الرحيم</p><br>
+        <p>شكراً جزيلاً لاختياركم <strong>البيت الدمشقي</strong> وجهةً لتناول طعامكم.</p><br>
+        <p>يسرنا إخباركم بأن طلب حجزكم قد وصلنا بنجاح، وسيقوم فريقنا المختص بالتواصل معكم في أقرب وقت ممكن للتأكيد النهائي على الموعد والتفاصيل.</p><br>
+        <p>نتشرف باستقبالكم في البيت الدمشقي، حيث نعدكم بتجربة طعام أصيلة تنقلكم إلى عبق دمشق الشام وطيب ضيافتها.</p><br>
+        <p style="color:var(--gold)">— فريق البيت الدمشقي</p>
+      </div>
+      <div style="margin-top:28px;display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
+        <a href="https://wa.me/212658587371" target="_blank" class="btn-p" style="font-size:.9rem;padding:12px 24px"><i class="fab fa-whatsapp"></i> تواصل معنا</a>
+        <button onclick="resetRes()" style="background:transparent;border:1px solid var(--border);color:var(--txt);padding:12px 24px;border-radius:50px;cursor:pointer;font-family:'Tajawal';font-size:.9rem">حجز آخر</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section id="locations">
+  <div class="sh rev">
+    <div class="stag">✦ فروعنا</div>
+    <h2 class="stitle">نحن في <span class="g">خدمتكم</span></h2>
+    <div class="sline"></div>
+    <p class="sdesc">ثلاثة فروع في الرباط لخدمتكم بأفضل تجربة طعام دمشقية أصيلة</p>
+  </div>
+  <div class="locs-g">
+    <div class="lc rev">
+      <div class="lc-map">
+        <iframe src="https://maps.google.com/maps?q=Hay+Riad+Annakhil+Rabat+Morocco&output=embed" loading="lazy" title="فرع حي الرياض"></iframe>
+      </div>
+      <div class="lc-body">
+        <span class="lc-badge">فرع ١</span>
+        <h3 class="lc-name">حي الرياض — النخيل</h3>
+        <div class="lc-info">
+          <div class="lci"><i class="fas fa-map-marker-alt"></i><span>حي الرياض، النخيل، الرباط</span></div>
+          <div class="lci"><i class="fas fa-clock"></i><span>يومياً: 11:00 — 23:00</span></div>
+        </div>
+        <a href="tel:+212632787068" class="lc-call"><i class="fas fa-phone"></i> 632 787 0678</a>
+      </div>
+    </div>
+    <div class="lc rev">
+      <div class="lc-map">
+        <iframe src="https://maps.google.com/maps?q=Hassan+Allal+Ben+Abdellah+Rabat+Morocco&output=embed" loading="lazy" title="فرع حسان"></iframe>
+      </div>
+      <div class="lc-body">
+        <span class="lc-badge">فرع ٢</span>
+        <h3 class="lc-name">حسان — ش. علال بن عبدالله</h3>
+        <div class="lc-info">
+          <div class="lci"><i class="fas fa-map-marker-alt"></i><span>حسان، شارع علال بن عبدالله، الرباط</span></div>
+          <div class="lci"><i class="fas fa-clock"></i><span>يومياً: 11:00 — 23:00</span></div>
+        </div>
+        <a href="tel:+212658587371" class="lc-call"><i class="fas fa-phone"></i> 0658587371</a>
+      </div>
+    </div>
+    <div class="lc rev">
+      <div class="lc-map">
+        <iframe src="https://maps.google.com/maps?q=Carousel+Mall+Rabat+Morocco&output=embed" loading="lazy" title="فرع كاروسيل مول"></iframe>
+      </div>
+      <div class="lc-body">
+        <span class="lc-badge">فرع ٣</span>
+        <h3 class="lc-name">كاروسيل مول</h3>
+        <div class="lc-info">
+          <div class="lci"><i class="fas fa-map-marker-alt"></i><span>كاروسيل مول، الرباط</span></div>
+          <div class="lci"><i class="fas fa-clock"></i><span>يومياً: 10:00 — 22:00</span></div>
+        </div>
+        <a href="tel:+212637010134" class="lc-call"><i class="fas fa-phone"></i> 0637010134</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section style="padding:0 6% 88px;background:var(--dark)">
+  <div class="del-ban rev">
+    <h2>🛵 خدمة <span style="color:var(--gold)">التوصيل</span></h2>
+    <p>نوصل طلبكم طازجاً إلى باب منزلكم في أسرع وقت ممكن</p>
+    <div class="del-apps">
+      <a href="https://wa.me/212658587371?text=أريد الطلب من البيت الدمشقي" target="_blank" class="dal">
+        <i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> اطلب عبر واتساب
+      </a>
+      <a href="tel:+212658587371" class="dal">
+        <i class="fas fa-phone" style="color:var(--gold);font-size:1.1rem"></i> اتصل بنا مباشرة
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="sh rev">
+    <div class="stag">✦ آراء عملائنا</div>
+    <h2 class="stitle">ماذا يقول <span class="g">زبائننا</span></h2>
+    <div class="sline"></div>
+  </div>
+  <div class="rv-sl" id="rvSl">
+    <div class="rv"><div class="rv-stars">★★★★★</div><p class="rv-txt">"أفضل شاورما جربتها في الرباط! النكهة أصيلة جداً وتذكرني بأطباق الشام. الخدمة سريعة والأجواء رائعة."</p><div class="rv-auth"><div class="rv-av">أ</div><div><div class="rv-name">أحمد بن علي</div><div class="rv-date">منذ أسبوع</div></div><i class="fab fa-google rv-g"></i></div></div>
+    <div class="rv"><div class="rv-stars">★★★★★</div><p class="rv-txt">"مطعم ممتاز! المشاوي لذيذة جداً والخدمة راقية. زرت فرع حي الرياض وكان الجو مميزاً. سأعود بالتأكيد!"</p><div class="rv-auth"><div class="rv-av">س</div><div><div class="rv-name">سارة المنصوري</div><div class="rv-date">منذ أسبوعين</div></div><i class="fab fa-google rv-g"></i></div></div>
+    <div class="rv"><div class="rv-stars">★★★★★</div><p class="rv-txt">"Meilleur restaurant syrien de Rabat! La shawarma est délicieuse et le service impeccable. Je recommande vivement!"</p><div class="rv-auth"><div class="rv-av">K</div><div><div class="rv-name">Karim Alaoui</div><div class="rv-date">Il y a 3 semaines</div></div><i class="fab fa-google rv-g"></i></div></div>
+    <div class="rv"><div class="rv-stars">★★★★★</div><p class="rv-txt">"التوصيل سريع جداً والطعام وصل ساخناً. الكباب الدمشقي لا مثيل له! شكراً للبيت الدمشقي على هذه التجربة."</p><div class="rv-auth"><div class="rv-av">م</div><div><div class="rv-name">محمد العمراني</div><div class="rv-date">منذ شهر</div></div><i class="fab fa-google rv-g"></i></div></div>
+    <div class="rv"><div class="rv-stars">★★★★★</div><p class="rv-txt">"أكلت في فرع كاروسيل مول وكانت التجربة استثنائية. المشاوي المشكلة رائعة جداً وكمياتها سخية. مكان يستحق الزيارة!"</p><div class="rv-auth"><div class="rv-av">ف</div><div><div class="rv-name">فاطمة الزهراء</div><div class="rv-date">منذ شهر</div></div><i class="fab fa-google rv-g"></i></div></div>
+    <div class="rv"><div class="rv-stars">★★★★★</div><p class="rv-txt">"Excellent! La qualité est toujours au rendez-vous. Le kebab est savoureux et les salades fraîches. Je commande régulièrement!"</p><div class="rv-auth"><div class="rv-av">L</div><div><div class="rv-name">Leila Benali</div><div class="rv-date">Il y a 2 mois</div></div><i class="fab fa-google rv-g"></i></div></div>
+  </div>
+  <div class="rv-nav">
+    <button onclick="slide(-1)"><i class="fas fa-chevron-right"></i></button>
+    <button onclick="slide(1)"><i class="fas fa-chevron-left"></i></button>
+  </div>
+  <div style="text-align:center;margin-top:26px" class="rev">
+    <a href="https://search.google.com/local/writereview?placeid=ChIJN1t_tDeuEmsRUsoyG83frY4" target="_blank"
+       style="color:var(--gold);text-decoration:none;font-size:.92rem;border-bottom:1px solid var(--border);padding-bottom:3px">
+      <i class="fab fa-google"></i> أضف تقييمك على Google
+    </a>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section id="social">
+  <div class="sh rev">
+    <div class="stag">✦ تابعونا</div>
+    <h2 class="stitle">تابعونا على <span class="g">إنستغرام</span></h2>
+    <div class="sline"></div>
+    <p class="sdesc">33,600+ متابع يشاركوننا شغفنا بالطعام الدمشقي الأصيل</p>
+  </div>
+  <div class="ig-g rev">
+    <div class="ig-i">🌯<div class="ig-ov"><i class="fab fa-instagram" style="color:#fff;font-size:1.4rem"></i></div></div>
+    <div class="ig-i">🍖<div class="ig-ov"><i class="fab fa-instagram" style="color:#fff;font-size:1.4rem"></i></div></div>
+    <div class="ig-i">🔥<div class="ig-ov"><i class="fab fa-instagram" style="color:#fff;font-size:1.4rem"></i></div></div>
+    <div class="ig-i">🥙<div class="ig-ov"><i class="fab fa-instagram" style="color:#fff;font-size:1.4rem"></i></div></div>
+    <div class="ig-i">🍗<div class="ig-ov"><i class="fab fa-instagram" style="color:#fff;font-size:1.4rem"></i></div></div>
+    <div class="ig-i">🥗<div class="ig-ov"><i class="fab fa-instagram" style="color:#fff;font-size:1.4rem"></i></div></div>
+  </div>
+  <div class="soc-links rev">
+    <a href="https://www.instagram.com/elbayt_eldimashki" target="_blank" class="sl ig"><i class="fab fa-instagram"></i><span>@elbayt_eldimashki</span></a>
+    <a href="https://wa.me/212658587371" target="_blank" class="sl wa"><i class="fab fa-whatsapp"></i><span>واتساب</span></a>
+    <a href="https://www.elbayteldimashki.com" target="_blank" class="sl"><i class="fas fa-globe"></i><span>elbayteldimashki.com</span></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-g">
+    <div>
+      <div class="fbrand">البيت الدمشقي</div>
+      <p class="fdesc">تجربة طعام سورية أصيلة في قلب الرباط. شاورما ومشاوي معدة بأجود المكونات الطازجة، في أجواء دمشقية تجعلك تعيش الضيافة الشامية الأصيلة.</p>
+      <div class="fsocs">
+        <a href="https://www.instagram.com/elbayt_eldimashki" target="_blank" class="fsoc"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/212658587371" target="_blank" class="fsoc"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.elbayteldimashki.com" target="_blank" class="fsoc"><i class="fas fa-globe"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4 class="fct">روابط سريعة</h4>
+      <ul class="fl">
+        <li><a href="#about"><i class="fas fa-chevron-left" style="font-size:.68rem"></i> من نحن</a></li>
+        <li><a href="#menu"><i class="fas fa-chevron-left" style="font-size:.68rem"></i> قائمة الطعام</a></li>
+        <li><a href="#reservation"><i class="fas fa-chevron-left" style="font-size:.68rem"></i> حجز طاولة</a></li>
+        <li><a href="#locations"><i class="fas fa-chevron-left" style="font-size:.68rem"></i> فروعنا</a></li>
+        <li><a href="#reviews"><i class="fas fa-chevron-left" style="font-size:.68rem"></i> آراء العملاء</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="fct">تواصل معنا</h4>
+      <ul class="fl">
+        <li><a href="tel:+212632787068"><i class="fas fa-phone"></i> 632 787 0678</a></li>
+        <li><a href="tel:+212658587371"><i class="fas fa-phone"></i> 0658587371</a></li>
+        <li><a href="tel:+212637010134"><i class="fas fa-phone"></i> 0637010134</a></li>
+        <li><a href="https://wa.me/212658587371" target="_blank"><i class="fab fa-whatsapp"></i> واتساب</a></li>
+        <li><a href="https://www.instagram.com/elbayt_eldimashki" target="_blank"><i class="fab fa-instagram"></i> إنستغرام</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbot">
+    <p>© 2025 البيت الدمشقي | Elbayt Eldimashki. جميع الحقوق محفوظة.</p>
+    <p>Rabat, Maroc</p>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-btns">
+  <a href="https://wa.me/212658587371?text=مرحبا، أريد الاستفسار" target="_blank" class="fb fb-wa">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fbt">تحدث معنا على واتساب</span>
+  </a>
+  <a href="tel:+212658587371" class="fb fb-call">
+    <i class="fas fa-phone"></i>
+    <span class="fbt">اتصل بنا الآن</span>
+  </a>
+  <a href="#reservation" class="fb fb-res">
+    <i class="fas fa-calendar-check"></i>
+    <span class="fbt">احجز طاولة</span>
+  </a>
+</div>
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></button>
+
+<!-- SCHEMA.ORG SEO -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"البيت الدمشقي",
+  "alternateName":"Elbayt Eldimashki",
+  "description":"مطعم سوري أصيل في الرباط يقدم أشهى الشاورما والمشاوي والأطباق الشامية",
+  "url":"https://www.elbayteldimashki.com",
+  "servesCuisine":["Syrian","Middle Eastern"],
+  "priceRange":"$$",
+  "sameAs":["https://www.instagram.com/elbayt_eldimashki"],
+  "hasOfferCatalog":{
+    "@type":"OfferCatalog",
+    "name":"قائمة الطعام",
+    "itemListElement":[
+      {"@type":"Offer","itemOffered":{"@type":"MenuItem","name":"شاورما الدجاج","description":"دجاج متبل بالتوابل السورية"}},
+      {"@type":"Offer","itemOffered":{"@type":"MenuItem","name":"شاورما الغنم","description":"لحم غنم طازج متبل بالبهارات الشامية"}},
+      {"@type":"Offer","itemOffered":{"@type":"MenuItem","name":"كباب دمشقي","description":"كباب من لحم البقر والغنم"}},
+      {"@type":"Offer","itemOffered":{"@type":"MenuItem","name":"مشاوي مشكلة","description":"تشكيلة فاخرة من أشهى المشاوي"}}
+    ]
+  },
+  "location":[
+    {"@type":"Place","name":"فرع حي الرياض","address":{"@type":"PostalAddress","streetAddress":"حي الرياض، النخيل","addressLocality":"الرباط","addressCountry":"MA"},"telephone":"+212632787068"},
+    {"@type":"Place","name":"فرع حسان","address":{"@type":"PostalAddress","streetAddress":"شارع علال بن عبدالله","addressLocality":"الرباط","addressCountry":"MA"},"telephone":"+212658587371"},
+    {"@type":"Place","name":"فرع كاروسيل مول","address":{"@type":"PostalAddress","streetAddress":"كاروسيل مول","addressLocality":"الرباط","addressCountry":"MA"},"telephone":"+212637010134"}
+  ],
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"23:00"}],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"387","bestRating":"5"}
+}
+</script>
+
+<script>
+// ===== TRANSLATIONS =====
+const LANGS = {
+  ar:{flag:'🇸🇦',name:'العربية',dir:'rtl',
+    nav_about:'من نحن',nav_menu:'قائمة الطعام',nav_loc:'فروعنا',nav_rev:'آراء العملاء',nav_cta:'احجز طاولة',
+    hero_badge:'✦ مطعم سوري أصيل ✦',hero_sub:'شاورما &nbsp;•&nbsp; مشاوي &nbsp;•&nbsp; أطباق سورية أصيلة',
+    hero_b1:'<i class="fas fa-calendar-check"></i> احجز طاولتك',hero_b2:'<i class="fas fa-utensils"></i> اكتشف القائمة',
+    hero_sc:'اكتشف',
+    st1:'سنوات من الخبرة',st2:'فروع في الرباط',st3:'متابع على إنستغرام',st4:'مكونات طازجة',
+    ab_tag:'✦ قصتنا',ab_tit:'تجربة طعام <span class="g">دمشقية أصيلة</span>',
+    ab_h3:'من دمشق إلى الرباط',
+    ab_p1:'في البيت الدمشقي، نحمل إليكم أصالة المطبخ السوري بكل تفاصيله ونكهاته الفريدة. من شاورما الدجاج والغنم المتبل بالتوابل العطرية، إلى المشاوي الشهية المعدة على الفحم الطبيعي.',
+    ab_p2:'كل وجبة هي قصة تروي حكاية المطبخ الشامي العريق، مُعدّة بأيدي متمرسة وقلوب محبة، لنمنحكم تجربة طعام لا تُنسى.',
+    ab_f1:'مشاوي طازجة يومياً على الفحم الطبيعي',ab_f2:'مكونات طازجة 100% من مصادر محلية',
+    ab_f3:'خدمة توصيل سريعة لجميع أحياء الرباط',ab_f4:'أكثر من 33,000 عميل راضٍ على إنستغرام',
+    mn_tag:'✦ قائمتنا',mn_tit:'أشهى <span class="g">المأكولات الدمشقية</span>',mn_desc:'اكتشف مجموعتنا المتنوعة من الأطباق السورية الأصيلة المعدة بأجود المكونات الطازجة',
+    t_all:'الكل',t_sh:'شاورما',t_ma:'مشاوي',t_sl:'سلطات',t_mz:'مزيز',
+    mn_wa:'واتساب',mn_order:'اطلب الآن',
+    mn_full:'<i class="fab fa-whatsapp"></i> القائمة الكاملة عبر واتساب',
+    rs_tag:'✦ احجز طاولتك',rs_tit:'استمتع بتجربة <span class="g">لا تُنسى</span>',
+    rs_desc:'احجز طاولتك الآن وسنضمن لك تجربة طعام استثنائية في أجواء دمشقية أصيلة',
+    rs_btn:'<i class="fas fa-calendar-check"></i> تأكيد الحجز',
+    lc_tag:'✦ فروعنا',lc_tit:'نحن في <span class="g">خدمتكم</span>',lc_desc:'ثلاثة فروع في الرباط لخدمتكم بأفضل تجربة طعام دمشقية أصيلة',
+    del_tit:'🛵 خدمة <span style="color:var(--gold)">التوصيل</span>',del_desc:'نوصل طلبكم طازجاً إلى باب منزلكم في أسرع وقت ممكن',
+    del_b1:'<i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> اطلب عبر واتساب',
+    del_b2:'<i class="fas fa-phone" style="color:var(--gold);font-size:1.1rem"></i> اتصل بنا مباشرة',
+    rv_tag:'✦ آراء عملائنا',rv_tit:'ماذا يقول <span class="g">زبائننا</span>',
+    rv_google:'<i class="fab fa-google"></i> أضف تقييمك على Google',
+    sc_tag:'✦ تابعونا',sc_tit:'تابعونا على <span class="g">إنستغرام</span>',sc_desc:'33,600+ متابع يشاركوننا شغفنا بالطعام الدمشقي الأصيل',
+    ft_desc:'تجربة طعام سورية أصيلة في قلب الرباط. شاورما ومشاوي معدة بأجود المكونات الطازجة، في أجواء دمشقية تجعلك تعيش الضيافة الشامية الأصيلة.',
+    ft_q:'روابط سريعة',ft_c:'تواصل معنا',
+    ft_copy:'© 2025 البيت الدمشقي | Elbayt Eldimashki. جميع الحقوق محفوظة.'
+  },
+  en:{flag:'🇬🇧',name:'English',dir:'ltr',
+    nav_about:'About Us',nav_menu:'Menu',nav_loc:'Our Branches',nav_rev:'Reviews',nav_cta:'Book a Table',
+    hero_badge:'✦ Authentic Syrian Restaurant ✦',hero_sub:'Shawarma &nbsp;•&nbsp; Grills &nbsp;•&nbsp; Authentic Syrian Dishes',
+    hero_b1:'<i class="fas fa-calendar-check"></i> Book Your Table',hero_b2:'<i class="fas fa-utensils"></i> Explore the Menu',
+    hero_sc:'Discover',
+    st1:'Years of Experience',st2:'Branches in Rabat',st3:'Instagram Followers',st4:'Fresh Ingredients',
+    ab_tag:'✦ Our Story',ab_tit:'An <span class="g">Authentic Damascus</span> Experience',
+    ab_h3:'From Damascus to Rabat',
+    ab_p1:'At Elbayt Eldimashki, we bring you the authenticity of Syrian cuisine in all its details and unique flavors. From marinated chicken and lamb shawarma to succulent grills prepared over natural charcoal.',
+    ab_p2:'Every meal tells the story of the ancient Levantine kitchen, prepared with skilled hands and loving hearts, to give you an unforgettable dining experience.',
+    ab_f1:'Fresh daily grills over natural charcoal',ab_f2:'100% fresh ingredients from local sources',
+    ab_f3:'Fast delivery service across all Rabat neighborhoods',ab_f4:'Over 33,000 satisfied customers on Instagram',
+    mn_tag:'✦ Our Menu',mn_tit:'The Finest <span class="g">Syrian Dishes</span>',mn_desc:'Discover our diverse collection of authentic Syrian dishes prepared with the finest fresh ingredients',
+    t_all:'All',t_sh:'Shawarma',t_ma:'Grills',t_sl:'Salads',t_mz:'Mezzes',
+    mn_wa:'WhatsApp',mn_order:'Order Now',
+    mn_full:'<i class="fab fa-whatsapp"></i> Full Menu via WhatsApp',
+    rs_tag:'✦ Book Your Table',rs_tit:'Enjoy an <span class="g">Unforgettable</span> Experience',
+    rs_desc:'Book your table now and we will guarantee you an exceptional dining experience in an authentic Damascene atmosphere',
+    rs_btn:'<i class="fas fa-calendar-check"></i> Confirm Reservation',
+    lc_tag:'✦ Our Branches',lc_tit:'We Are at <span class="g">Your Service</span>',lc_desc:'Three branches in Rabat serving you the best authentic Damascene dining experience',
+    del_tit:'🛵 <span style="color:var(--gold)">Delivery</span> Service',del_desc:'We deliver your order fresh to your doorstep as fast as possible',
+    del_b1:'<i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> Order via WhatsApp',
+    del_b2:'<i class="fas fa-phone" style="color:var(--gold);font-size:1.1rem"></i> Call Us Directly',
+    rv_tag:'✦ Customer Reviews',rv_tit:'What Our <span class="g">Customers Say</span>',
+    rv_google:'<i class="fab fa-google"></i> Add Your Review on Google',
+    sc_tag:'✦ Follow Us',sc_tit:'Follow Us on <span class="g">Instagram</span>',sc_desc:'33,600+ followers sharing our passion for authentic Syrian cuisine',
+    ft_desc:'An authentic Syrian dining experience in the heart of Rabat. Shawarma and grills prepared with the finest fresh ingredients, in a Damascene atmosphere.',
+    ft_q:'Quick Links',ft_c:'Contact Us',
+    ft_copy:'© 2025 Elbayt Eldimashki. All rights reserved.'
+  },
+  es:{flag:'🇪🇸',name:'Español',dir:'ltr',
+    nav_about:'Nosotros',nav_menu:'Menú',nav_loc:'Nuestras Sucursales',nav_rev:'Reseñas',nav_cta:'Reservar Mesa',
+    hero_badge:'✦ Restaurante Sirio Auténtico ✦',hero_sub:'Shawarma &nbsp;•&nbsp; Parrillas &nbsp;•&nbsp; Platos Sirios Auténticos',
+    hero_b1:'<i class="fas fa-calendar-check"></i> Reservar Mesa',hero_b2:'<i class="fas fa-utensils"></i> Ver el Menú',
+    hero_sc:'Descubrir',
+    st1:'Años de Experiencia',st2:'Sucursales en Rabat',st3:'Seguidores en Instagram',st4:'Ingredientes Frescos',
+    ab_tag:'✦ Nuestra Historia',ab_tit:'Una Experiencia <span class="g">Auténtica de Damasco</span>',
+    ab_h3:'De Damasco a Rabat',
+    ab_p1:'En Elbayt Eldimashki, te traemos la autenticidad de la cocina siria con todos sus detalles y sabores únicos. Desde shawarma de pollo y cordero marinado con especias aromáticas, hasta deliciosas parrillas preparadas sobre carbón natural.',
+    ab_p2:'Cada comida cuenta la historia de la antigua cocina levantina, preparada con manos expertas y corazones amorosos, para brindarte una experiencia gastronómica inolvidable.',
+    ab_f1:'Parrillas frescas diariamente sobre carbón natural',ab_f2:'Ingredientes 100% frescos de fuentes locales',
+    ab_f3:'Servicio de entrega rápido en todos los barrios de Rabat',ab_f4:'Más de 33,000 clientes satisfechos en Instagram',
+    mn_tag:'✦ Nuestro Menú',mn_tit:'Los Mejores <span class="g">Platos Sirios</span>',mn_desc:'Descubre nuestra variada colección de platos sirios auténticos preparados con los mejores ingredientes frescos',
+    t_all:'Todo',t_sh:'Shawarma',t_ma:'Parrillas',t_sl:'Ensaladas',t_mz:'Mezzes',
+    mn_wa:'WhatsApp',mn_order:'Pedir Ahora',
+    mn_full:'<i class="fab fa-whatsapp"></i> Menú Completo vía WhatsApp',
+    rs_tag:'✦ Reserva tu Mesa',rs_tit:'Disfruta una Experiencia <span class="g">Inolvidable</span>',
+    rs_desc:'Reserva tu mesa ahora y te garantizamos una experiencia gastronómica excepcional en un ambiente damasceno auténtico',
+    rs_btn:'<i class="fas fa-calendar-check"></i> Confirmar Reserva',
+    lc_tag:'✦ Nuestras Sucursales',lc_tit:'Estamos a <span class="g">Tu Servicio</span>',lc_desc:'Tres sucursales en Rabat para servirte la mejor experiencia gastronómica damascena auténtica',
+    del_tit:'🛵 Servicio de <span style="color:var(--gold)">Entrega</span>',del_desc:'Entregamos tu pedido fresco hasta la puerta de tu casa lo más rápido posible',
+    del_b1:'<i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> Pedir vía WhatsApp',
+    del_b2:'<i class="fas fa-phone" style="color:var(--gold);font-size:1.1rem"></i> Llamarnos Directamente',
+    rv_tag:'✦ Reseñas de Clientes',rv_tit:'Lo que Dicen <span class="g">Nuestros Clientes</span>',
+    rv_google:'<i class="fab fa-google"></i> Deja tu Reseña en Google',
+    sc_tag:'✦ Síguenos',sc_tit:'Síguenos en <span class="g">Instagram</span>',sc_desc:'33,600+ seguidores compartiendo nuestra pasión por la auténtica cocina siria',
+    ft_desc:'Una experiencia gastronómica siria auténtica en el corazón de Rabat. Shawarma y parrillas preparadas con los mejores ingredientes frescos.',
+    ft_q:'Enlaces Rápidos',ft_c:'Contáctanos',
+    ft_copy:'© 2025 Elbayt Eldimashki. Todos los derechos reservados.'
+  },
+  fr:{flag:'🇫🇷',name:'Français',dir:'ltr',
+    nav_about:'À Propos',nav_menu:'Menu',nav_loc:'Nos Succursales',nav_rev:'Avis',nav_cta:'Réserver une Table',
+    hero_badge:'✦ Restaurant Syrien Authentique ✦',hero_sub:'Shawarma &nbsp;•&nbsp; Grillades &nbsp;•&nbsp; Plats Syriens Authentiques',
+    hero_b1:'<i class="fas fa-calendar-check"></i> Réserver Votre Table',hero_b2:'<i class="fas fa-utensils"></i> Explorer le Menu',
+    hero_sc:'Découvrir',
+    st1:"Années d'Expérience",st2:'Succursales à Rabat',st3:'Abonnés Instagram',st4:'Ingrédients Frais',
+    ab_tag:'✦ Notre Histoire',ab_tit:'Une Expérience <span class="g">Authentique de Damas</span>',
+    ab_h3:'De Damas à Rabat',
+    ab_p1:"Chez Elbayt Eldimashki, nous vous apportons l'authenticité de la cuisine syrienne dans tous ses détails et saveurs uniques. Du shawarma de poulet et d'agneau mariné aux épices aromatiques, aux grillades succulentes préparées sur charbon naturel.",
+    ab_p2:'Chaque repas raconte l\'histoire de l\'ancienne cuisine levantine, préparée avec des mains expertes et des cœurs aimants, pour vous offrir une expérience gastronomique inoubliable.',
+    ab_f1:'Grillades fraîches quotidiennes sur charbon naturel',ab_f2:'Ingrédients 100% frais de sources locales',
+    ab_f3:'Service de livraison rapide dans tous les quartiers de Rabat',ab_f4:'Plus de 33 000 clients satisfaits sur Instagram',
+    mn_tag:'✦ Notre Menu',mn_tit:'Les Meilleurs <span class="g">Plats Syriens</span>',mn_desc:'Découvrez notre collection variée de plats syriens authentiques préparés avec les meilleurs ingrédients frais',
+    t_all:'Tout',t_sh:'Shawarma',t_ma:'Grillades',t_sl:'Salades',t_mz:'Mezzes',
+    mn_wa:'WhatsApp',mn_order:'Commander',
+    mn_full:'<i class="fab fa-whatsapp"></i> Menu Complet via WhatsApp',
+    rs_tag:'✦ Réservez Votre Table',rs_tit:'Profitez d\'une Expérience <span class="g">Inoubliable</span>',
+    rs_desc:'Réservez votre table maintenant et nous vous garantissons une expérience gastronomique exceptionnelle dans une atmosphère damascène authentique',
+    rs_btn:'<i class="fas fa-calendar-check"></i> Confirmer la Réservation',
+    lc_tag:'✦ Nos Succursales',lc_tit:'Nous Sommes à <span class="g">Votre Service</span>',lc_desc:'Trois succursales à Rabat pour vous servir la meilleure expérience culinaire damascène authentique',
+    del_tit:'🛵 Service de <span style="color:var(--gold)">Livraison</span>',del_desc:'Nous livrons votre commande fraîche à votre porte le plus vite possible',
+    del_b1:'<i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> Commander via WhatsApp',
+    del_b2:'<i class="fas fa-phone" style="color:var(--gold);font-size:1.1rem"></i> Nous Appeler Directement',
+    rv_tag:"✦ Avis de Nos Clients",rv_tit:'Ce que Disent <span class="g">Nos Clients</span>',
+    rv_google:'<i class="fab fa-google"></i> Laisser un Avis sur Google',
+    sc_tag:'✦ Suivez-nous',sc_tit:'Suivez-nous sur <span class="g">Instagram</span>',sc_desc:'33 600+ abonnés partageant notre passion pour la cuisine syrienne authentique',
+    ft_desc:'Une expérience gastronomique syrienne authentique au cœur de Rabat. Shawarma et grillades préparés avec les meilleurs ingrédients frais.',
+    ft_q:'Liens Rapides',ft_c:'Contactez-nous',
+    ft_copy:'© 2025 Elbayt Eldimashki. Tous droits réservés.'
+  },
+  de:{flag:'🇩🇪',name:'Deutsch',dir:'ltr',
+    nav_about:'Über Uns',nav_menu:'Speisekarte',nav_loc:'Unsere Filialen',nav_rev:'Bewertungen',nav_cta:'Tisch Reservieren',
+    hero_badge:'✦ Authentisches Syrisches Restaurant ✦',hero_sub:'Shawarma &nbsp;•&nbsp; Grillgerichte &nbsp;•&nbsp; Authentisch Syrische Küche',
+    hero_b1:'<i class="fas fa-calendar-check"></i> Tisch Reservieren',hero_b2:'<i class="fas fa-utensils"></i> Speisekarte Entdecken',
+    hero_sc:'Entdecken',
+    st1:'Jahre Erfahrung',st2:'Filialen in Rabat',st3:'Instagram-Follower',st4:'Frische Zutaten',
+    ab_tag:'✦ Unsere Geschichte',ab_tit:'Ein <span class="g">Authentisches Damaskus</span>-Erlebnis',
+    ab_h3:'Von Damaskus nach Rabat',
+    ab_p1:'Bei Elbayt Eldimashki bringen wir Ihnen die Authentizität der syrischen Küche mit all ihren Details und einzigartigen Aromen. Von mariniertem Hühner- und Lammschawarma mit aromatischen Gewürzen bis hin zu köstlichen Grillgerichten auf natürlicher Holzkohle.',
+    ab_p2:'Jede Mahlzeit erzählt die Geschichte der alten levantinischen Küche, zubereitet mit geschickten Händen und liebevollen Herzen, um Ihnen ein unvergessliches Speiseerlebnis zu bieten.',
+    ab_f1:'Täglich frische Grillgerichte auf natürlicher Holzkohle',ab_f2:'100% frische Zutaten aus lokalen Quellen',
+    ab_f3:'Schneller Lieferservice in alle Stadtteile von Rabat',ab_f4:'Über 33.000 zufriedene Kunden auf Instagram',
+    mn_tag:'✦ Unsere Speisekarte',mn_tit:'Die Feinsten <span class="g">Syrischen Gerichte</span>',mn_desc:'Entdecken Sie unsere vielfältige Auswahl authentischer syrischer Gerichte, zubereitet mit den besten frischen Zutaten',
+    t_all:'Alle',t_sh:'Shawarma',t_ma:'Grillgerichte',t_sl:'Salate',t_mz:'Mezzes',
+    mn_wa:'WhatsApp',mn_order:'Jetzt Bestellen',
+    mn_full:'<i class="fab fa-whatsapp"></i> Vollständige Speisekarte per WhatsApp',
+    rs_tag:'✦ Tisch Reservieren',rs_tit:'Genießen Sie ein <span class="g">Unvergessliches</span> Erlebnis',
+    rs_desc:'Reservieren Sie jetzt Ihren Tisch und wir garantieren Ihnen ein außergewöhnliches Speiseerlebnis in authentischer Damaszener Atmosphäre',
+    rs_btn:'<i class="fas fa-calendar-check"></i> Reservierung Bestätigen',
+    lc_tag:'✦ Unsere Filialen',lc_tit:'Wir Sind für <span class="g">Sie Da</span>',lc_desc:'Drei Filialen in Rabat für das beste authentische Damaszener Speiseerlebnis',
+    del_tit:'🛵 <span style="color:var(--gold)">Liefer</span>service',del_desc:'Wir liefern Ihre Bestellung frisch bis an Ihre Haustür so schnell wie möglich',
+    del_b1:'<i class="fab fa-whatsapp" style="color:#25D366;font-size:1.2rem"></i> Per WhatsApp Bestellen',
+    del_b2:'<i class="fas fa-phone" style="color:var(--gold);font-size:1.1rem"></i> Direkt Anrufen',
+    rv_tag:'✦ Kundenbewertungen',rv_tit:'Was Unsere <span class="g">Kunden Sagen</span>',
+    rv_google:'<i class="fab fa-google"></i> Bewertung auf Google hinterlassen',
+    sc_tag:'✦ Folgen Sie Uns',sc_tit:'Folgen Sie Uns auf <span class="g">Instagram</span>',sc_desc:'33.600+ Follower, die unsere Leidenschaft für authentische syrische Küche teilen',
+    ft_desc:'Ein authentisches syrisches Speiseerlebnis im Herzen von Rabat. Shawarma und Grillgerichte aus den besten frischen Zutaten.',
+    ft_q:'Schnelllinks',ft_c:'Kontakt',
+    ft_copy:'© 2025 Elbayt Eldimashki. Alle Rechte vorbehalten.'
+  }
+};
+
+let curLang='ar';
+
+function toggleLang(e){
+  e.stopPropagation();
+  const d=document.getElementById('langDrop');
+  const ch=document.getElementById('langChev');
+  d.classList.toggle('open');
+  ch.style.transform=d.classList.contains('open')?'rotate(180deg)':'';
+}
+document.addEventListener('click',()=>{
+  document.getElementById('langDrop').classList.remove('open');
+  document.getElementById('langChev').style.transform='';
+});
+
+function setLang(code){
+  const t=LANGS[code];
+  if(!t)return;
+  curLang=code;
+  // Update html dir
+  document.documentElement.lang=code;
+  document.documentElement.dir=t.dir;
+  document.body.style.direction=t.dir;
+  // Update flag/name
+  document.getElementById('aFlag').textContent=t.flag;
+  document.getElementById('aLang').textContent=t.name;
+  // Active item
+  document.querySelectorAll('.lang-item').forEach(i=>i.classList.remove('act'));
+  document.querySelectorAll('.lang-item').forEach(i=>{if(i.textContent.trim().includes(t.name))i.classList.add('act')});
+  // Close dropdown
+  document.getElementById('langDrop').classList.remove('open');
+  document.getElementById('langChev').style.transform='';
+
+  // Nav links
+  const nl=document.querySelectorAll('.nav-links li a');
+  if(nl[0])nl[0].textContent=t.nav_about;
+  if(nl[1])nl[1].textContent=t.nav_menu;
+  if(nl[2])nl[2].textContent=t.nav_loc;
+  if(nl[3])nl[3].textContent=t.nav_rev;
+  if(nl[4])nl[4].textContent=t.nav_cta;
+
+  // Mobile menu links
+  const ml=document.querySelectorAll('.mob-menu a');
+  if(ml[0])ml[0].textContent=code==='ar'?'الرئيسية':'Home';
+  if(ml[1])ml[1].textContent=t.nav_about;
+  if(ml[2])ml[2].textContent=t.nav_menu;
+  if(ml[3])ml[3].textContent=t.nav_cta;
+  if(ml[4])ml[4].textContent=t.nav_loc;
+  if(ml[5])ml[5].textContent=t.nav_rev;
+
+  // Hero
+  const hs=document.querySelector('.hero-sub');if(hs)hs.innerHTML=t.hero_sub;
+  const hbs=document.querySelectorAll('.hero-btns a');
+  if(hbs[0])hbs[0].innerHTML=t.hero_b1;if(hbs[1])hbs[1].innerHTML=t.hero_b2;
+  const hsc=document.querySelector('.hero-scroll span');if(hsc)hsc.textContent=t.hero_sc;
+
+  // Stats
+  const stl=document.querySelectorAll('.stat-l');
+  [t.st1,t.st2,t.st3,t.st4].forEach((v,i)=>{if(stl[i])stl[i].textContent=v});
+
+  // About
+  const atag=document.querySelector('#about .stag');if(atag)atag.textContent=t.ab_tag;
+  const atit=document.querySelector('#about .stitle');if(atit)atit.innerHTML=t.ab_tit;
+  const ah3=document.querySelector('.about-t h3');if(ah3)ah3.textContent=t.ab_h3;
+  const ap=document.querySelectorAll('.about-t p');
+  if(ap[0])ap[0].textContent=t.ab_p1;if(ap[1])ap[1].textContent=t.ab_p2;
+  const afs=document.querySelectorAll('.about-feat span');
+  [t.ab_f1,t.ab_f2,t.ab_f3,t.ab_f4].forEach((v,i)=>{if(afs[i])afs[i].textContent=v});
+
+  // Menu
+  const mtag=document.querySelector('#menu .stag');if(mtag)mtag.textContent=t.mn_tag;
+  const mtit=document.querySelector('#menu .stitle');if(mtit)mtit.innerHTML=t.mn_tit;
+  const mdesc=document.querySelector('#menu .sdesc');if(mdesc)mdesc.textContent=t.mn_desc;
+  const tabs=document.querySelectorAll('.mtab');
+  [t.t_all,t.t_sh,t.t_ma,t.t_sl,t.t_mz].forEach((v,i)=>{if(tabs[i])tabs[i].textContent=v});
+  document.querySelectorAll('.mc-price').forEach(p=>p.textContent=t.mn_order);
+  document.querySelectorAll('.mc-btn').forEach(b=>b.textContent=t.mn_wa);
+  const mfull=document.querySelector('#menu .rev .btn-p');if(mfull)mfull.innerHTML=t.mn_full;
+
+  // Reservation
+  const rtag=document.querySelector('#reservation .stag');if(rtag)rtag.textContent=t.rs_tag;
+  const rtit=document.querySelector('#reservation .stitle');if(rtit)rtit.innerHTML=t.rs_tit;
+  const rdesc=document.querySelector('#reservation .sdesc');if(rdesc)rdesc.textContent=t.rs_desc;
+  const rbtn=document.querySelector('.res-btn');if(rbtn)rbtn.innerHTML=t.rs_btn;
+
+  // Locations
+  const ltag=document.querySelector('#locations .stag');if(ltag)ltag.textContent=t.lc_tag;
+  const ltit=document.querySelector('#locations .stitle');if(ltit)ltit.innerHTML=t.lc_tit;
+  const ldesc=document.querySelector('#locations .sdesc');if(ldesc)ldesc.textContent=t.lc_desc;
+
+  // Delivery
+  const delh=document.querySelector('.del-ban h2');if(delh)delh.innerHTML=t.del_tit;
+  const delp=document.querySelector('.del-ban p');if(delp)delp.textContent=t.del_desc;
+  const dalbs=document.querySelectorAll('.dal');
+  if(dalbs[0])dalbs[0].innerHTML=t.del_b1;if(dalbs[1])dalbs[1].innerHTML=t.del_b2;
+
+  // Reviews
+  const rvtag=document.querySelector('#reviews .stag');if(rvtag)rvtag.textContent=t.rv_tag;
+  const rvtit=document.querySelector('#reviews .stitle');if(rvtit)rvtit.innerHTML=t.rv_tit;
+  const rvg=document.querySelector('#reviews .rev a');if(rvg)rvg.innerHTML=t.rv_google;
+
+  // Social
+  const sctag=document.querySelector('#social .stag');if(sctag)sctag.textContent=t.sc_tag;
+  const sctit=document.querySelector('#social .stitle');if(sctit)sctit.innerHTML=t.sc_tit;
+  const scdesc=document.querySelector('#social .sdesc');if(scdesc)scdesc.textContent=t.sc_desc;
+
+  // Footer
+  const fdesc=document.querySelector('.fdesc');if(fdesc)fdesc.textContent=t.ft_desc;
+  const fcts=document.querySelectorAll('.fct');
+  if(fcts[0])fcts[0].textContent=t.ft_q;if(fcts[1])fcts[1].textContent=t.ft_c;
+  const fcopy=document.querySelector('.fbot p');if(fcopy)fcopy.textContent=t.ft_copy;
+}
+
+// Loader
+window.addEventListener('load',()=>setTimeout(()=>document.getElementById('loader').classList.add('h'),700));
+
+// Nav scroll
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('sc',scrollY>70);
+  document.getElementById('btt').classList.toggle('show',scrollY>300);
+});
+
+// Mobile menu
+function openMob(){document.getElementById('mob').classList.add('open');document.body.style.overflow='hidden'}
+function closeMob(){document.getElementById('mob').classList.remove('open');document.body.style.overflow=''}
+
+// Scroll reveal
+const obs=new IntersectionObserver(en=>en.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>obs.observe(el));
+
+// Menu tabs
+document.querySelectorAll('.mtab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.mtab').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');
+  const c=t.dataset.c;
+  document.querySelectorAll('.mc').forEach(m=>m.style.display=(c==='all'||m.dataset.c===c)?'':'none');
+}));
+
+// Reservation
+function doRes(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.res-btn');
+  btn.textContent='جاري المعالجة...';btn.disabled=true;
+  setTimeout(()=>{
+    document.getElementById('resForm').style.display='none';
+    document.getElementById('resOk').classList.add('show');
+  },1100);
+}
+function resetRes(){
+  document.getElementById('resForm').reset();
+  document.getElementById('resForm').style.display='';
+  const btn=document.querySelector('.res-btn');
+  btn.innerHTML='<i class="fas fa-calendar-check"></i> تأكيد الحجز';
+  btn.disabled=false;
+  document.getElementById('resOk').classList.remove('show');
+}
+
+// Reviews slider
+function slide(d){document.getElementById('rvSl').scrollBy({left:d*370,behavior:'smooth'})}
+
+// Min date
+const di=document.getElementById('dInput');
+if(di)di.min=new Date().toISOString().split('T')[0];
+
+// Smooth anchor scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const t=document.querySelector(a.getAttribute('href'));
+  if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+scrollY-75,behavior:'smooth'})}
+}));
+</script>
+</body>
+</html>
